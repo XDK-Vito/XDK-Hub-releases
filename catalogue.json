@@ -165,6 +165,25 @@
       "tags": ["Impression 3D", "Atelier", "Klipper"]
     },
     {
+      "id": "github:XDK-Studio-Chansons-releases",
+      "github": { "repo": "XDK-Studio-Chansons-releases" },
+      "nom": "XDK Studio Chansons (bêta)",
+      "categorie": "logiciels",
+      "resume": "Tes paroles chantées par l'IA, sur ton PC, façon Suno : l'IA écrit aussi les paroles, le style et la pochette. Version bêta.",
+      "description": "Tu écris tes paroles (ou tu donnes juste une idée), l'IA les **chante** avec la musique, **sur ton PC** : pas d'abonnement en ligne, pas de file d'attente, tes chansons restent chez toi.\n\n- **🪄 Tout écrire** : titre, paroles avec l'arrangement de chaque partie, style, BPM et tonalité, à partir d'une idée.\n- **Réglages façon Suno** : Étrangeté, Influence du style, Variété, Exclure des styles, style automatique.\n- **Voix de référence** : un son, **ta voix au micro** ou le son du PC, en cover ou « voix seulement ». Personas.\n- **Pour chaque chanson** : Prolonger, Remplacer une section, Remixer, Remasteriser, **pistes séparées**, **pochette par l'IA**, **clip 9:16** avec les paroles, Radio de la chanson, MP3 320 / WAV / FLAC, partage Discord.\n- **⭐ Qualité Max** en option (ACE-Step XL).\n\n**Version bêta** : dis-nous ce qui coince sur le Discord.",
+      "note": "BÊTA. Il faut une carte graphique NVIDIA (GTX 10 ou plus récente, 8 Go de mémoire vidéo minimum) ou AMD Radeon RX 7000 / 9000, 16 Go de mémoire vive et environ 40 Go libres : le moteur (ComfyUI, ACE-Step 1.5, Gemma 4, Z-Image) se télécharge au premier lancement.",
+      "licence": {
+        "produit": "studio-chansons",
+        "fichier": "XDK Studio Chansons\\licence.txt",
+        "sel": "XDK-TEAM-DEV",
+        "achat": "https://xdkvito.gumroad.com/l/studio-chansons",
+        "prix": "Essai gratuit 24 h, puis 4,99 € pour 1 mois ou 19,99 € à vie."
+      },
+      "liens": [{ "label": "Discord XDK TEAM DEV", "url": "https://discord.gg/zEC35KSuxt" }],
+      "couleur": "#ff3ea5",
+      "tags": ["Musique", "IA", "Chansons"]
+    },
+    {
       "id": "github:MW4-Intel-releases",
       "nom": "MW4 Intel",
       "categorie": "logiciels",
