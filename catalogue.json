@@ -195,6 +195,22 @@
       "tags": ["Musique", "Paroles", "Rimes"]
     },
     {
+      "id": "xdk-chat",
+      "github": { "repo": "XDK-Chat-releases", "fichier": "XDK-Chat.exe" },
+      "icone": "https://github.com/XDK-Vito/XDK-Chat-releases/releases/latest/download/icon.png",
+      "nom": "XDK Chat (bêta)",
+      "categorie": "logiciels",
+      "resume": "La plateforme de la TEAM XDK façon Discord : serveurs, messages privés, groupes, vocal, caméra et partage d'écran. Version bêta, codée en Rust. Gratuit.",
+      "description": "⚠️ **Version bêta** : tout ce qui est listé marche, mais l'appli évolue chaque jour. Elle est **codée en Rust** 🦀 (serveur axum + SQLite, appli Tauri 2).\n\n- **Serveurs** avec catégories, salons texte et vocaux, **rôles** et **salons privés**, invitations par lien.\n- **Messages** en temps réel : réponses, réactions, épingles, recherche, fichiers et images.\n- **Amis**, **messages privés**, **groupes** jusqu'à 10, **appels** vocal / vidéo / écran avec sonnerie, blocage.\n- **Vocal** à plusieurs, **caméra**, **partage d'écran**, et **overlay en jeu** (Ctrl+Maj+X).\n- **Ton interface à toi** sans coder : thèmes, fond d'écran, police, taille, CSS perso.\n- **XDK Plugins** façon BetterDiscord, chacun dans un bac à sable (sans Internet ni accès au compte).\n- Un seul fichier, et il se met à jour tout seul avec des versions **signées** par la team.",
+      "note": "Bêta. On entre sur invitation : demande un lien à la team sur le Discord. Il utilise Microsoft Edge WebView2, déjà présent sur Windows 10 et 11 à jour.",
+      "liens": [
+        { "label": "Page GitHub (bêta)", "url": "https://github.com/XDK-Vito/XDK-Chat-releases" },
+        { "label": "Discord XDK TEAM DEV", "url": "https://discord.gg/zEC35KSuxt" }
+      ],
+      "couleur": "#8b5cf6",
+      "tags": ["Bêta", "Rust", "Discord", "Vocal"]
+    },
+    {
       "id": "github:XDK-Launcher-releases",
       "icone": "https://github.com/XDK-Vito/XDK-Launcher-releases/releases/download/v2.4/icon.png",
       "nom": "XDK Launcher",
