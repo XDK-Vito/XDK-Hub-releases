@@ -211,6 +211,22 @@
       "tags": ["Bêta", "Rust", "Discord", "Vocal"]
     },
     {
+      "id": "github:XDK-Wallpaper-releases",
+      "github": { "repo": "XDK-Wallpaper-releases", "fichier": "XDK-Wallpaper.exe" },
+      "icone": "https://github.com/XDK-Vito/XDK-Wallpaper-releases/releases/latest/download/icon.png",
+      "nom": "XDK Wallpaper",
+      "categorie": "logiciels",
+      "resume": "Les fonds d'écran animés de la TEAM XDK sur ton Bureau, sans Steam : un clic et le fond se glisse derrière tes icônes. Gratuit, codé en Rust.",
+      "description": "Ton **Wallpaper Engine à toi**, gratuit et sans Steam. Codé en **Rust** 🦀, un seul fichier de 7 Mo.\n\n- **Un clic** : le fond est téléchargé, vérifié et glissé **derrière les icônes** de ton Bureau.\n- **Les fonds de la TEAM XDK**, à commencer par **GTA VI : Compte à rebours Vice City**. Les nouveaux arrivent tout seuls.\n- **Compatible Wallpaper Engine** : les fonds web et vidéo marchent tels quels, avec leurs réglages, le **son de ton PC** et le **titre + la pochette** de ta musique (Spotify, YouTube, Deezer…). Tes créations Wallpaper Engine apparaissent toutes seules.\n- **Tes propres fonds** : une vidéo (mp4, webm), une image, une page web ou un dossier de fond.\n- **Plusieurs écrans**, **pause automatique pendant tes jeux** en plein écran, **lancement avec Windows**.\n- Il se met à jour tout seul avec des versions **signées** par la team.",
+      "note": "Il utilise Microsoft Edge WebView2, déjà présent sur Windows 10 et 11 à jour. Fermer la fenêtre garde ton fond : pour tout arrêter, icône près de l'horloge → Quitter.",
+      "liens": [
+        { "label": "Page GitHub", "url": "https://github.com/XDK-Vito/XDK-Wallpaper-releases" },
+        { "label": "Discord XDK TEAM DEV", "url": "https://discord.gg/zEC35KSuxt" }
+      ],
+      "couleur": "#3fe0ff",
+      "tags": ["Fonds d'écran", "Animé", "Rust", "Gratuit"]
+    },
+    {
       "id": "github:XDK-Launcher-releases",
       "icone": "https://github.com/XDK-Vito/XDK-Launcher-releases/releases/download/v2.4/icon.png",
       "nom": "XDK Launcher",
@@ -239,12 +255,12 @@
       "ordre": 0,
       "resume": "Le compte à rebours jusqu'à GTA VI sur un coucher de soleil à Vice City qui bouge au rythme de ta musique.",
       "workshop": "3832447482",
-      "note": "Il faut Wallpaper Engine (Steam). Clique sur « S'abonner dans Steam », puis sur « Mettre en fond d'écran » : le hub l'ouvre directement dans Wallpaper Engine. Tu le trouves aussi dans Wallpaper Engine en cherchant « XDK » dans le Workshop.",
-      "liens": [{ "label": "Page du Workshop", "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3832447482" }],
+      "note": "Sans Steam : installe XDK Wallpaper (gratuit, catégorie Logiciels) et clique sur « Télécharger et mettre en fond ». Avec Wallpaper Engine (Steam) : clique sur « S'abonner dans Steam », puis sur « Mettre en fond d'écran » : le hub l'ouvre directement dans Wallpaper Engine.",
+      "liens": [{ "label": "XDK Wallpaper (gratuit)", "url": "https://github.com/XDK-Vito/XDK-Wallpaper-releases" }, { "label": "Page du Workshop", "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3832447482" }],
       "icone": "https://github.com/XDK-Vito/XDK-Wallpapers-releases/releases/download/gta6-vice-city/icon.png",
       "banniere": "https://github.com/XDK-Vito/XDK-Wallpapers-releases/releases/download/gta6-vice-city/preview.jpg",
       "couleur": "#ff3fb4",
-      "tags": ["Wallpaper Engine", "GTA VI", "Animé"]
+      "tags": ["XDK Wallpaper", "Wallpaper Engine", "GTA VI", "Animé"]
     },
     {
       "id": "mod-menus",
