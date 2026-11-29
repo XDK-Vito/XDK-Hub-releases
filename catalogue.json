@@ -179,6 +179,22 @@
       "tags": ["Call of Duty", "Méta", "DMZ"]
     },
     {
+      "id": "parolier",
+      "github": { "repo": "Parolier", "fichier": "Parolier.exe" },
+      "icone": "https://github.com/XDK-Vito/Parolier/releases/latest/download/icon.png",
+      "nom": "Parolier",
+      "categorie": "logiciels",
+      "resume": "Écris tes paroles : syllabes et rimes en direct, dictionnaire de rimes hors ligne, métronome et prompteur. Gratuit.",
+      "description": "Pour écrire tes textes de rap ou de chanson :\n\n- **Syllabes en direct** : le nombre de syllabes de chaque ligne s'affiche à gauche (mode parlé ou chanté).\n- **Rimes en direct** : les lettres A, B, C… à droite montrent quelles lignes riment (ABAB, AABB…).\n- **Dictionnaire de rimes** hors ligne, plus de 100 000 mots, basé sur la prononciation : rimes riches, approchées, multisyllabiques et assonances.\n- Sections [Couplet] [Refrain] [Pont], métronome avec tap tempo, prompteur pour enregistrer, boîte à idées.\n- Sans compte et sans pub, tes textes restent sur ton PC. Il se met à jour tout seul.",
+      "note": "Il utilise Microsoft Edge WebView2, déjà présent sur Windows 10 et 11 à jour.",
+      "liens": [
+        { "label": "Version Android (APK)", "url": "https://github.com/XDK-Vito/Parolier/releases/latest/download/Parolier.apk" },
+        { "label": "Discord XDK TEAM DEV", "url": "https://discord.gg/zEC35KSuxt" }
+      ],
+      "couleur": "#f2b35c",
+      "tags": ["Musique", "Paroles", "Rimes"]
+    },
+    {
       "id": "github:XDK-Launcher-releases",
       "icone": "https://github.com/XDK-Vito/XDK-Launcher-releases/releases/download/v2.4/icon.png",
       "nom": "XDK Launcher",
@@ -187,6 +203,17 @@
       "note": "Pour l'installer sur ta TV : copie l'APK sur une clé USB, ou ouvre la page GitHub dans l'app Downloader de ta TV.",
       "couleur": "#b45cff",
       "tags": ["Android TV", "Google TV"]
+    },
+    {
+      "id": "parolier-android",
+      "github": { "repo": "Parolier", "fichier": "Parolier.apk" },
+      "icone": "https://github.com/XDK-Vito/Parolier/releases/latest/download/icon.png",
+      "nom": "Parolier",
+      "categorie": "android",
+      "resume": "Écris tes paroles sur ton téléphone : syllabes et rimes en direct, dictionnaire de rimes hors ligne, mémos vocaux. Gratuit.",
+      "note": "Pour téléphone et tablette Android (6.0 et plus) : copie l'APK sur ton téléphone et ouvre-le. Il se met à jour tout seul.",
+      "couleur": "#f2b35c",
+      "tags": ["Android", "Musique", "Paroles"]
     },
     {
       "id": "fond-gta6-vice-city",
