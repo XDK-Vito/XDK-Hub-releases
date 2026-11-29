@@ -195,7 +195,7 @@
       "tags": ["Musique", "Paroles", "Rimes"]
     },
     {
-      "id": "xdk-chat",
+      "id": "github:XDK-Chat-releases",
       "github": { "repo": "XDK-Chat-releases", "fichier": "XDK-Chat.exe" },
       "icone": "https://github.com/XDK-Vito/XDK-Chat-releases/releases/latest/download/icon.png",
       "nom": "XDK Chat (bêta)",
