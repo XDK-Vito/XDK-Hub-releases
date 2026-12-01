@@ -203,6 +203,25 @@
       "tags": ["Vidéo", "IA", "Clips"]
     },
     {
+      "id": "github:PromptForge-AI-releases",
+      "github": { "repo": "PromptForge-AI-releases", "fichier": "PromptForge-AI.exe" },
+      "nom": "PromptForge AI",
+      "categorie": "logiciels",
+      "resume": "Ton idée de logiciel devient un prompt maître pour Claude Code : analyse, architecture, Skills, agents et prompt en 16 sections.",
+      "description": "Décris ton idée en une phrase : **PromptForge AI** écrit le prompt complet, prêt à coller dans Claude Code.\n\n- **Analyse** de ton idée : domaine, utilisateurs, modules, risques. Tu gardes, tu écartes ou tu réécris.\n- **Architecture** proposée et justifiée : stack, modèle de données, dossiers.\n- **Skills et agents** : il lit ceux qui sont vraiment installés sur ton PC et propose ceux qui servent. Rien n'est inventé.\n- **Prompt Studio** : 16 sections, 3 niveaux de détail, édition, verrou, versions, comparaison, recherche.\n- **Export** en .md, .txt, .json ou dossier complet. Templates, historique et sauvegarde quotidienne.\n\n**Tout sur ton PC** : pas de compte, pas de clé API, aucune IA distante. Les prompts sont écrits par des règles : relis-les avant de t'en servir.\n\nLa clé se demande sur le Discord XDK TEAM DEV, catégorie PROMPTFORGE AI, avec le code PC affiché par le logiciel.",
+      "note": "Windows 10 ou 11 (64 bits), rien d'autre à installer. Le premier lancement prend quelques secondes de plus. Une version à installer (avec raccourcis) est sur la page GitHub.",
+      "licence": {
+        "produit": "promptforge",
+        "fichier": "promptforge-ai\\licence.txt",
+        "sel": "XDK-TEAM-DEV",
+        "achat": "https://xdkvito.gumroad.com/l/promptforge",
+        "prix": "Essai gratuit 24 h, puis 5 € pour 1 mois ou 15 € à vie."
+      },
+      "liens": [{ "label": "Discord XDK TEAM DEV", "url": "https://discord.gg/zEC35KSuxt" }],
+      "couleur": "#8b5cff",
+      "tags": ["Claude Code", "Prompts", "Développement"]
+    },
+    {
       "id": "github:MW4-Intel-releases",
       "nom": "MW4 Intel",
       "categorie": "logiciels",
