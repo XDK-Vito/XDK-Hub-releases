@@ -184,6 +184,25 @@
       "tags": ["Musique", "IA", "Chansons"]
     },
     {
+      "id": "github:XDK-Clip-Studio-releases",
+      "github": { "repo": "XDK-Clip-Studio-releases", "fichier": "XDK-Clip-Studio.exe" },
+      "nom": "XDK Clip Studio (bêta)",
+      "categorie": "logiciels",
+      "resume": "Ta chanson devient un clip musical : ton perso chante sur ta voix, les plans suivent le rythme, les paroles s'affichent en karaoké.",
+      "description": "Glisse ta chanson et une photo de ton perso : **XDK Clip Studio** fait le clip.\n\n- **Plan automatique** : tempo, couplets et refrains repérés, coupes sur les temps forts.\n- **Ton perso chante** (lip sync) sur ta voix, en plusieurs prises mélangées au montage.\n- **3 façons de faire les vidéos** : **Mon PC** (IA sur ta carte graphique, gratuit et sans limite), **sites gratuits** (fichiers préparés, tu importes) ou **fal.ai** avec ta clé.\n- **Paroles calées** (Whisper) et sous-titres stylés, karaoké mot par mot, SRT / ASS.\n- **Montage automatique** MP4 en 16:9, 9:16 et 1:1, rushes pour CapCut / DaVinci.\n\n**Version bêta** : dis-nous ce qui coince sur le Discord.",
+      "note": "BÊTA. Mode Mon PC : carte NVIDIA (ou AMD Radeon RX 7000 / 9000) avec 8 Go de mémoire vidéo pour les scènes, 12 Go + 32 Go de mémoire vive pour le chant, et environ 50 Go libres (ComfyUI, Wan 2.2, InfiniteTalk téléchargés au besoin). Sans grosse carte : mode sites gratuits. Chrome ou Edge.",
+      "licence": {
+        "produit": "clip-studio",
+        "fichier": "XDK Clip Studio\\licence.txt",
+        "sel": "XDK-TEAM-DEV",
+        "achat": "https://xdkvito.gumroad.com/l/clip-studio",
+        "prix": "Essai gratuit 24 h, puis 5 € pour 1 mois ou 15 € à vie."
+      },
+      "liens": [{ "label": "Discord XDK TEAM DEV", "url": "https://discord.gg/zEC35KSuxt" }],
+      "couleur": "#00e5ff",
+      "tags": ["Vidéo", "IA", "Clips"]
+    },
+    {
       "id": "github:MW4-Intel-releases",
       "nom": "MW4 Intel",
       "categorie": "logiciels",
