@@ -1,6 +1,6 @@
 {
  "format": 1,
- "date": "2026-12-02T00:29:39.122Z",
+ "date": "2026-12-02T02:45:35.232Z",
  "fichiers": {
   "f69f45c76f22652ed212a8d09200309c326530f1ceb88566010d631c0dd1d254": "MW4-Intel-releases/v1.0.0/MW4Intel.exe",
   "1986daa48c61f5714e1f0215b54e6a48744540ba4d62850e4e27ee12b10caf68": "MW4-Intel-releases/v1.0.0/MW4Intel.exe.sig",
@@ -217,6 +217,9 @@
   "6539986a961c68f4f3f1cd919c63ebde95f7cb5cd03d8bfd2e8096239f5fe8b1": "XDK-Hub-releases/v1.5.1/latest.yml",
   "bb7d42489aff9e79d356575146fb633b3cc186e3611efbdb0af1cc045d6c1aa4": "XDK-Hub-releases/v1.5.1/XDK-Hub-Setup.exe",
   "b07587b7bc682cb19e83d679d331521279e4256d27b7c95ce4b2671338b6eff6": "XDK-Hub-releases/v1.5.1/XDK-Hub-Setup.exe.blockmap",
+  "49a3d94ed654b6201f8c175a5cdf042e8f420857f525dba5d807916ef3f4afda": "XDK-Hub-releases/v1.5.2/latest.yml",
+  "161e011e5711b8d77df9f8fc916c129e6d24f93c3eb46f56aec8334a5a6e234e": "XDK-Hub-releases/v1.5.2/XDK-Hub-Setup.exe",
+  "521db656ffacb5c918b3b72f803a6274f15679f0c3829d2441a7b7f6c02c7be3": "XDK-Hub-releases/v1.5.2/XDK-Hub-Setup.exe.blockmap",
   "211356c131bd3ecc44930308273e9606eda041a65d4b2b82a9e316e1492c3e87": "XDK-Launcher-releases/v2.1/XDK-Launcher.apk",
   "c146c67a4aa5614e037e9cfad197cfd4064bf0e50597c88bb4abd6afeb474bf6": "XDK-Launcher-releases/v2.1/XDK-Setup.zip",
   "3194482e289a0c13d13a99c3feaa02892af4fd5324eb082d6098ae57b22e57db": "XDK-Launcher-releases/v2.2/XDK-Launcher.apk",
