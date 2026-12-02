@@ -1,6 +1,6 @@
 {
  "format": 1,
- "date": "2026-12-02T02:45:35.232Z",
+ "date": "2026-12-02T03:36:49.702Z",
  "fichiers": {
   "f69f45c76f22652ed212a8d09200309c326530f1ceb88566010d631c0dd1d254": "MW4-Intel-releases/v1.0.0/MW4Intel.exe",
   "1986daa48c61f5714e1f0215b54e6a48744540ba4d62850e4e27ee12b10caf68": "MW4-Intel-releases/v1.0.0/MW4Intel.exe.sig",
@@ -134,10 +134,13 @@
   "0a92a1430ab2fa3e768f6ade62c86176e7f2a906634a36371cb2cb9c4d760d6c": "XDK-Cle-Securite-releases/v1.4.3/icon.png",
   "8a4d99d35cdebd23d9dc98fbbafddf329560dca0693156cc3503c7f77f3054a9": "XDK-Cle-Securite-releases/v1.4.3/XDKCleSecurite.exe",
   "99104e159f8b2bee1c545cb4e462e1270d9e16a840ffed16ad419396161bb6f6": "XDK-Cle-Securite-releases/v1.4.3/XDKCleSecurite.exe.sig",
-  "7bec17c81cfde33712e1ad219bc1a5b12aa99aee6cb959dbef45b1ce1cec0037": "XDK-Clip-Studio-releases/v1.0.0/icon.png",
   "001196caadbeb8a4844181e9d1e08be8009d806e26d6a6015613df4dc294406d": "XDK-Clip-Studio-releases/v1.0.0/XDK-Clip-Studio.exe",
   "eeeba759c4170e6e5a7ea4b63cab9530a66d60ff6db7d230de54318377072d78": "XDK-Clip-Studio-releases/v1.0.0/XDK-Clip-Studio.exe.sha256",
   "4b17b6276ca5356589cdc39ba4deee46bb4c7e033eb55730bce991e0ae75e891": "XDK-Clip-Studio-releases/v1.0.0/XDK-Clip-Studio.exe.sig",
+  "7bec17c81cfde33712e1ad219bc1a5b12aa99aee6cb959dbef45b1ce1cec0037": "XDK-Clip-Studio-releases/v1.1.0/icon.png",
+  "9ea72f6cfbf1a864c1a3e255163fa4f1bc543a758032ba7252518916ebd5f857": "XDK-Clip-Studio-releases/v1.1.0/XDK-Clip-Studio.exe",
+  "74692bb200b5f894261174daa81e56df69e1fe7f01718446d8fefeafe3495571": "XDK-Clip-Studio-releases/v1.1.0/XDK-Clip-Studio.exe.sha256",
+  "c188f15b6254792b144aa04bf01ff5b39dadfe448b2062a9ff8780bc2366deca": "XDK-Clip-Studio-releases/v1.1.0/XDK-Clip-Studio.exe.sig",
   "e37a57b3a542c286d9c93fd06d956a4c52f4fa18756af8319ffd03f58608e64c": "XDK-Clips-releases/v1.0.0/XDKClips.exe",
   "5137228b02034f7506184419bebbae961dd2a9f46265f54b5de4d5f9f76cc45d": "XDK-Clips-releases/v1.0.0/XDKClips.exe.sig",
   "fb16fa9c7c849eb3f60b588ea55a98018159638b7dc2b1ea36811ac914fe3d02": "XDK-Clips-releases/v1.1.0/XDKClips.exe",
