@@ -1,6 +1,6 @@
 {
  "format": 1,
- "date": "2026-12-02T17:55:03.939Z",
+ "date": "2026-12-02T18:02:56.284Z",
  "fichiers": {
   "f69f45c76f22652ed212a8d09200309c326530f1ceb88566010d631c0dd1d254": "MW4-Intel-releases/v1.0.0/MW4Intel.exe",
   "1986daa48c61f5714e1f0215b54e6a48744540ba4d62850e4e27ee12b10caf68": "MW4-Intel-releases/v1.0.0/MW4Intel.exe.sig",
@@ -40,6 +40,8 @@
   "e1f3f6c3452450fc97c3f857980b2ce2f5758fb9585c9186a70e8ae5dddf8a51": "Parolier/v1.2/icon.png",
   "055d8d0a3e48a1d15c6b572140755e01731268082e8d820bcc5f5975851677bd": "Parolier/v1.2/Parolier.apk",
   "81615fa618da68ff45957a53831ea6ffce91ef36b5223d9aaa5deedfe7f7b7b5": "Parolier/v1.2/Parolier.exe",
+  "2344df8affc857e01edfbfcded5fc64549146987fb9952561abbbfe750b7fba0": "Parolier/v1.3/Parolier.apk",
+  "9d971df0a51fa9afb333a25b64c9176fdc5c93be52140a58e28328ab75cd1c01": "Parolier/v1.3/Parolier.exe",
   "424eba2fa3debed10de0cc7b55147f3ef04ffddd8c6fc858297338f3ff59fa20": "PromptForge-AI-releases/v1.0.0/icon.png",
   "92e52c77a431faf7df868fea2f00adcc7b471f8583795725ee0d13248dfaf4ca": "PromptForge-AI-releases/v1.0.0/PromptForge-AI-Setup.exe",
   "32e37b3b65265b9fb203bc22f40fa6da8fc38fcb6aee7cc09332d12dfe1a401b": "PromptForge-AI-releases/v1.0.0/PromptForge-AI-Setup.exe.sha256",
