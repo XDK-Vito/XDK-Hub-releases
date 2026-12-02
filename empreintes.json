@@ -1,6 +1,6 @@
 {
  "format": 1,
- "date": "2026-12-02T00:25:04.554Z",
+ "date": "2026-12-02T00:29:39.122Z",
  "fichiers": {
   "f69f45c76f22652ed212a8d09200309c326530f1ceb88566010d631c0dd1d254": "MW4-Intel-releases/v1.0.0/MW4Intel.exe",
   "1986daa48c61f5714e1f0215b54e6a48744540ba4d62850e4e27ee12b10caf68": "MW4-Intel-releases/v1.0.0/MW4Intel.exe.sig",
@@ -254,6 +254,9 @@
   "c801f07d2e99ff56a35af891c4c53a2700b817f828d69a4c91736b8bc5f7df5c": "XDK-Studio-Chansons-releases/v0.9.0/XDK-Studio-Chansons.exe.sha256",
   "a563cff3ac6cc89e38e16cf532395008febabf40b18ebd531dafa7ff5e1a10a6": "XDK-Studio-Chansons-releases/v0.9.1/XDK-Studio-Chansons.exe",
   "55e2ee0cfcc7b835a610ab9e1cee1f9d7c065375f69664e02db8835253675585": "XDK-Studio-Chansons-releases/v0.9.1/XDK-Studio-Chansons.exe.sha256",
+  "69fa63e1149f232f7f790a38ff8408765d8cecfca89410c053faf7b9ff931948": "XDK-Studio-Chansons-releases/v0.9.2/XDK-Studio-Chansons.exe",
+  "1a274f080c630a1562bac8f8cb2596768d8334a17aa93a9678da99fa9fdb4949": "XDK-Studio-Chansons-releases/v0.9.2/XDK-Studio-Chansons.exe.sha256",
+  "67233d9050da689ee2802712b5a039aec3a6f3c2f7b30a47e699232eb29bb221": "XDK-Studio-Chansons-releases/v0.9.2/XDK-Studio-Chansons.exe.sig",
   "1f428d5b967da9461368f4b927a5a5cd57c047b55c4c15341b8815f76ebcded5": "XDK-Suivi-releases/v1.0.0/icone.png",
   "f32db4676de179daa5e327733821d6abc3472b28bf57fa01dd0f854aafc881bd": "XDK-Suivi-releases/v1.0.0/XDKSuivi.exe",
   "779f8d65b5d619d37b955fc927a2e3af8d9c30674db2c597aad0afa7c8178e05": "XDK-Suivi-releases/v1.0.0/XDKSuivi.exe.sig",
@@ -313,10 +316,13 @@
   "67a04fc482d1e901e3041bee1aee2641aadc72e58b3befe5149344466aa80506": "XDK-Wallpaper-releases/v1.0.0/version.json",
   "c6c9971ec7264eceaf726a89e12d3a93c65be8f872882b52f87eb6244d91e816": "XDK-Wallpaper-releases/v1.0.0/XDK-Wallpaper.exe",
   "ac8df5ceb9f060da1efce55170ae46554438fd9661a4460f2ecabd70c310b2d6": "XDK-Wallpaper-releases/v1.0.0/XDK-Wallpaper.exe.sha256",
-  "1c0808d33bbd11e57fbb049593f1ddb975a097b42897ecf9f8a63baba798c018": "XDK-Wallpaper-releases/v1.1.0/icon.png",
   "d0d2a5cfb20b1f0a07bf676b304ce17af5722e1ae95bcfa9b8cb049cdc81fb55": "XDK-Wallpaper-releases/v1.1.0/version.json",
   "4522cff7b615432db7bb1962471a1e90ae795d3055297df9482130b1914f7225": "XDK-Wallpaper-releases/v1.1.0/XDK-Wallpaper.exe",
   "413fed2d65a347f300d0fa68989bae4d898fbaabb8532e2fd3bb30d75020e013": "XDK-Wallpaper-releases/v1.1.0/XDK-Wallpaper.exe.sha256",
+  "1c0808d33bbd11e57fbb049593f1ddb975a097b42897ecf9f8a63baba798c018": "XDK-Wallpaper-releases/v1.1.1/icon.png",
+  "a20cca1972b1b79255e53f44be635156e3e34d218f0d9ec1a62f9ceae7a7c549": "XDK-Wallpaper-releases/v1.1.1/version.json",
+  "0f7c0114e396f19c842501151399b63daac1a2811c613a4bc1f0181dce1b4a01": "XDK-Wallpaper-releases/v1.1.1/XDK-Wallpaper.exe",
+  "9fc40f0e31722ad988a670e71aebf36342977a855500d3b81d2d77f3424ac38c": "XDK-Wallpaper-releases/v1.1.1/XDK-Wallpaper.exe.sha256",
   "21dae06764ab21fe326c2422fd36c9f7dafb7437ea4124369dc79d3dd70be26c": "XDK-Wallpapers-releases/gta6-vice-city/icon.png",
   "622131def005eca7aa388f5cc66654fe947dd692ef983b32faa478996a949d8a": "XDK-Wallpapers-releases/gta6-vice-city/preview.jpg",
   "8de008af86b8d46a4807a062542d503a202f5c6fa6d30f52637190fa14a622fe": "XDK-Wallpapers-releases/gta6-vice-city/XDK-Wallpaper-GTA6.zip"
