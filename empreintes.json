@@ -1,6 +1,6 @@
 {
  "format": 1,
- "date": "2026-12-02T18:02:56.284Z",
+ "date": "2026-12-02T19:01:13.406Z",
  "fichiers": {
   "f69f45c76f22652ed212a8d09200309c326530f1ceb88566010d631c0dd1d254": "MW4-Intel-releases/v1.0.0/MW4Intel.exe",
   "1986daa48c61f5714e1f0215b54e6a48744540ba4d62850e4e27ee12b10caf68": "MW4-Intel-releases/v1.0.0/MW4Intel.exe.sig",
@@ -37,9 +37,9 @@
   "aa80102c64f2cc66522d5b6bdab3c5a23a0f142e2dec0b8891e91a8b4bcaeec4": "MW4-Intel-releases/v1.0.8/MW4Intel.exe.sig",
   "29de406f70b20eeef77856e5329e54195671ef46b03be625cd79a188155e1391": "MW4-Intel-releases/v1.0.9/MW4Intel.exe",
   "1c0722110c62099824caf7028cddeae35859d1dd040087328011b28423047148": "MW4-Intel-releases/v1.0.9/MW4Intel.exe.sig",
-  "e1f3f6c3452450fc97c3f857980b2ce2f5758fb9585c9186a70e8ae5dddf8a51": "Parolier/v1.2/icon.png",
   "055d8d0a3e48a1d15c6b572140755e01731268082e8d820bcc5f5975851677bd": "Parolier/v1.2/Parolier.apk",
   "81615fa618da68ff45957a53831ea6ffce91ef36b5223d9aaa5deedfe7f7b7b5": "Parolier/v1.2/Parolier.exe",
+  "e1f3f6c3452450fc97c3f857980b2ce2f5758fb9585c9186a70e8ae5dddf8a51": "Parolier/v1.3/icon.png",
   "2344df8affc857e01edfbfcded5fc64549146987fb9952561abbbfe750b7fba0": "Parolier/v1.3/Parolier.apk",
   "9d971df0a51fa9afb333a25b64c9176fdc5c93be52140a58e28328ab75cd1c01": "Parolier/v1.3/Parolier.exe",
   "424eba2fa3debed10de0cc7b55147f3ef04ffddd8c6fc858297338f3ff59fa20": "PromptForge-AI-releases/v1.0.0/icon.png",
@@ -66,6 +66,8 @@
   "8676fb3f57b8fe2951f4177b4f600f52d99a20b1ab4cd536fa0b2494a1afc5bd": "XDK-3D-Control-Center-releases/v2.5.0/icone.png",
   "fb34706a515cad5297ba6b8c662ef787295aba98648bc6f0661ac28a242d2e51": "XDK-3D-Control-Center-releases/v2.5.0/XDK-3D-Control-Center.exe",
   "180bf905e15c6bdc47995ed701bcb0c067db6416ab050ac891e57cf53098f470": "XDK-3D-Control-Center-releases/v2.5.0/XDK-3D-Control-Center.exe.sha256",
+  "ba27b890c52b4f3e74cb1a2176182c51db7d609f5c18060c65c6d6b9af413e25": "XDK-3D-Control-Center-releases/v2.5.1/XDK-3D-Control-Center.exe",
+  "0a1ebffe33e1196cb7befdef814f5419511f744ec9c04cce8e9e25d625d235be": "XDK-3D-Control-Center-releases/v2.5.1/XDK-3D-Control-Center.exe.sha256",
   "dc7eda79fe9d78aec7e84b6c04dcb9e18344a14efcd7252f22ab10c15e46fd24": "XDK-Chat-releases/v0.4.0/version.json",
   "1e6272963d26bd8fa83fb26b7afd7c504769c3fc12694af603f51123d5fdd3c8": "XDK-Chat-releases/v0.4.0/XDK-Chat.exe",
   "4c36a7f41737a0788d024cdfa85d3eb1b6229e016cafb978e65bff54c65380b5": "XDK-Chat-releases/v0.4.0/XDK-Chat.exe.sha256",
