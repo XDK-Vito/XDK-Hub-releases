@@ -284,6 +284,23 @@
       "tags": ["Fonds d'écran", "Animé", "Rust", "Gratuit"]
     },
     {
+      "id": "xdk-team-off",
+      "github": { "repo": "xdk-team-off-launcher", "fichier": "XDK-TEAM-OFF-Windows.zip", "lancer": "HeavyMP.exe" },
+      "icone": "https://github.com/XDK-Vito/xdk-team-off-launcher/releases/latest/download/icon.png",
+      "nom": "XDK TEAM OFF",
+      "categorie": "jeux",
+      "resume": "Le launcher du serveur Euro Truck Simulator 2 de la TEAM XDK : convois à plusieurs avec les mods du serveur, missions, entreprises et suivi des livraisons.",
+      "description": "Pour rouler ensemble sur le serveur **XDK TEAM OFF** dans Euro Truck Simulator 2 :\n\n- **Convois** : rejoins le serveur de la team en un clic. Le launcher télécharge et vérifie les mods du serveur (peintures de la team, packs…).\n- **Missions à plusieurs** : crée une livraison dans l'onglet Missions, tes potes la rejoignent depuis leur launcher.\n- **Entreprises** : crée ta société comme sur TruckBook (nom, tag, couleur), recrute des chauffeurs, nomme des managers.\n- **Mon suivi** : chaque livraison sur le serveur part dans ton carnet de bord et dans le classement de la team.\n- Tout en français. Le Hub l'installe et le met à jour tout seul.\n\nCréé avec HeavyMP - https://heavymp.com",
+      "note": "Il faut Euro Truck Simulator 2 sur Steam. Windows demande les droits administrateur au lancement : le launcher installe son plugin dans le dossier du jeu. Ferme le launcher HeavyMP officiel avant de l'ouvrir.",
+      "liens": [
+        { "label": "Page GitHub", "url": "https://github.com/XDK-Vito/xdk-team-off-launcher" },
+        { "label": "HeavyMP", "url": "https://heavymp.com" },
+        { "label": "Discord XDK TEAM DEV", "url": "https://discord.gg/zEC35KSuxt" }
+      ],
+      "couleur": "#d7262f",
+      "tags": ["ETS2", "Multijoueur", "Camion", "Convoi"]
+    },
+    {
       "id": "github:XDK-Launcher-releases",
       "icone": "https://github.com/XDK-Vito/XDK-Launcher-releases/releases/download/v2.4/icon.png",
       "nom": "XDK Launcher",
