@@ -1,6 +1,6 @@
 {
  "format": 1,
- "date": "2026-12-26T01:08:51.811Z",
+ "date": "2026-12-26T01:24:06.557Z",
  "fichiers": {
   "f69f45c76f22652ed212a8d09200309c326530f1ceb88566010d631c0dd1d254": "MW4-Intel-releases/v1.0.0/MW4Intel.exe",
   "1986daa48c61f5714e1f0215b54e6a48744540ba4d62850e4e27ee12b10caf68": "MW4-Intel-releases/v1.0.0/MW4Intel.exe.sig",
@@ -29,9 +29,11 @@
   "acee201ec55f6db8a358cb314fd3e89b18e3261d03309e3ed6bc76d6891d676d": "MW4-Intel-releases/v1.0.19/MW4Intel.exe.sig",
   "c06f5cc6ff0131839f1dcb7f82bfeb72f63a3fc901a200a25ec82d4ee894fd78": "MW4-Intel-releases/v1.0.2/MW4Intel.exe",
   "dad9c430617f8637e0d8c46bc915db7a7d6de431e41a3d64b75cfc0d77b7882f": "MW4-Intel-releases/v1.0.2/MW4Intel.exe.sig",
-  "0824c9029c5bb050024c3ccdc30793a5406e7b0eb6bd22f8fb6fedcbc663c168": "MW4-Intel-releases/v1.0.20/icon.png",
   "34d1cf64a687285a1ee6dda41e4ad129a03817eb6a97000ffefe566b010c328d": "MW4-Intel-releases/v1.0.20/MW4Intel.exe",
   "2da1d87e3dfa3c67768d783c1b2988e7618606769f16ce3b95fccb85f6318e1a": "MW4-Intel-releases/v1.0.20/MW4Intel.exe.sig",
+  "0824c9029c5bb050024c3ccdc30793a5406e7b0eb6bd22f8fb6fedcbc663c168": "MW4-Intel-releases/v1.0.21/icon.png",
+  "46752e0a1858988d564edbae0975da2603752c12e962657535cc8bfb79dfe299": "MW4-Intel-releases/v1.0.21/MW4Intel.exe",
+  "4ab6d02574231c06eb1f8e9d8269908c87111b369b6e94764f5962333d63a2e7": "MW4-Intel-releases/v1.0.21/MW4Intel.exe.sig",
   "cb4836caba4a0e933b5a934b16acd659302e016db2459ecceb4f9012f982c5de": "MW4-Intel-releases/v1.0.3/MW4Intel.exe",
   "630d129a0b5992103f15c33ae5781c93f210a8d2f4ae2f535a9d9c58da2a7abe": "MW4-Intel-releases/v1.0.3/MW4Intel.exe.sig",
   "cc4f6343280edd5f903fdb77d2864a91415c3cb4386fedfdf6805b557a7fa100": "MW4-Intel-releases/v1.0.4/MW4Intel.exe",
